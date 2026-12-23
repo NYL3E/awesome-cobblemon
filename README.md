@@ -60,6 +60,8 @@ Tools marked with ★ are made by the team that maintains this list.
 - [Cobblemon Wiki](https://wiki.cobblemon.com/) - Written with the community, the first place to look.
 - [Installation guide](https://pokerayou.academy/en/cobblemon-install-guide/) ★ - Fabric or NeoForge, launcher by launcher, and the exact error messages with their fix.
 - [Beginner guide](https://pokerayou.academy/en/cobblemon-beginner-guide/) ★ - What to do first, in order.
+- [Pokédex](https://pokerayou.academy/en/cobblemon-pokedex/) ★ - The recipe, scanning, why it does not register, search, commands, and the mods that work with 1.8.4.
+- [Missing Pokémon](https://pokerayou.academy/en/cobblemon-missing-pokemon/) ★ - The 120 that Cobblemon 1.8.4 does not have, the add-ons that bring them, and where they spawn.
 - [Fishing](https://pokerayou.academy/en/cobblemon-fishing/) ★ - What bites where, with which bait and which Lure level, for 160 Pokémon.
 - [Crafting recipes](https://pokerayou.academy/en/cobblemon-crafting-recipes/) ★ - All 789 recipes, with a search field.
 - [Poké Balls](https://pokerayou.academy/en/cobblemon-poke-balls/) ★ - The 46 recipes, the three that changed in 1.7, and how to get the GS Ball.
@@ -95,7 +97,7 @@ Fabric and NeoForge tell you which loader the latest version supports. A datapac
 - [Navas ZA Megas](https://modrinth.com/mod/navas-zamega) - The Mega Evolutions of Pokémon Legends: Z-A, on top of Mega Showdown. Fabric, NeoForge.
 - [Cobblemon: AllTheMons](https://modrinth.com/mod/allthemons) - A merge of many community packs of missing Pokémon, with the permission of their authors. Fabric, NeoForge, [source](https://github.com/Lvnatic-T/AllTheMons).
 - [Cobblemon: AllTheMons x Mega Showdown](https://modrinth.com/mod/allthemons-x-mega-showdown-legacy) - The version of AllTheMons that runs with Mega Showdown. Pick one of the two, never both. Fabric, NeoForge, [source](https://gitlab.com/lvnatic/allthemons-x-mega-showdown).
-- [Complete Cobblemon Collection](https://modrinth.com/mod/complete-cobblemon-collection-myths-and-legends-compat) - Hundreds of Pokémon that Cobblemon does not have yet, with models, spawns and animations. Fabric, NeoForge, [source](https://github.com/Complete-Cobblemon-Collection-Team).
+- [Complete Cobblemon Collection](https://modrinth.com/mod/complete-cobblemon-collection-myths-and-legends-compat) - Models for the 120 Pokémon that Cobblemon 1.8.4 does not have. Its legendaries only spawn in the “w Legendary Spawns” edition. Clashes with Mega Showdown. Fabric, NeoForge, [source](https://github.com/Complete-Cobblemon-Collection-Team).
 - [Myths and Legends](https://modrinth.com/mod/cobblemon-myths-and-legends-sidemod) - Key items to carry so that a legendary can appear in the right biome. Fabric, NeoForge.
 - [Cobblemon Café](https://modrinth.com/mod/cobble-caf-forms) - Outfits from Pokémon Café ReMix. Fabric, NeoForge.
 - [Cobblemon Alatia's Fakemon Pack](https://modrinth.com/mod/cobblemon-alatias-fakemon-pack) - Fan-made Pokémon from the Alatia region. Fabric, NeoForge.
