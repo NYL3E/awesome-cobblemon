@@ -46,6 +46,7 @@ Tools marked with ★ are made by the team that maintains this list.
 ### Repair and create
 
 - [Mod checker](https://pokerayou.academy/en/cobblemon-mod-checker/) ★ - Drop your mods folder: it reads each mod in your browser and says which one breaks Cobblemon 1.8.4.
+- [167 add-ons by use](https://pokerayou.academy/en/cobblemon-addons/) ★ - Version, loader and what each one needs, with the result on 1.8.4.
 - [Crash log reader](https://pokerayou.academy/en/cobblemon-crash-log-reader/) ★ - Drop a crash report: it names the mod at fault and the known bug, when there is one.
 - [Pack Doctor](https://cobble-hub.com/modpack-scanner.html) - Reads the export of a modpack, finds missing dependencies and duplicate mods.
 - [mclo.gs](https://mclo.gs/) - Share a log file with a short link when you ask for help.
@@ -195,6 +196,7 @@ After an update of Cobblemon, update its add-ons at the same time: one made for 
 - [Cobblemon Official Modpack for NeoForge](https://modrinth.com/modpack/cobblemon-neoforge) - The same pack for NeoForge.
 - [COBBLEVERSE](https://modrinth.com/modpack/cobbleverse) - A full adventure with gyms, badges, legendaries and Mega Evolution. Fabric only.
 - [All the Mons](https://github.com/AllTheMods/All-the-Mons) - All the Mods 10 with Cobblemon, a very large pack.
+- [60 modpacks compared](https://pokerayou.academy/en/cobblemon-modpacks/) ★ - What each one adds, its Cobblemon version, size and memory, with filters.
 
 ## Data
 
@@ -202,6 +204,7 @@ After an update of Cobblemon, update its add-ons at the same time: one made for 
 - [cobblemon-data](https://github.com/NYL3E/cobblemon-data) ★ - Version 1.8.4 as clean JSON and CSV: species, evolutions, spawns, habitats, structures, moves, TMs, recipes, drops, rides. Served by jsDelivr.
 - [Cobblemon 1.8.4 on Kaggle](https://www.kaggle.com/datasets/pokenyle/cobblemon-data) ★ - The same tables, ready for a notebook.
 - [Cobblemon spreadsheet](https://pokerayou.academy/en/cobblemon-spreadsheet/) ★ - One Excel file with every spawn, recipe and drop.
+- [Cobblemon MCP server](https://github.com/NYL3E/cobblemon-mcp) ★ - Lets an AI assistant (Claude, Codex, Gemini CLI, Cursor) answer from the data of 1.8.4, on your own computer.
 
 ## Make your own add-on
 
