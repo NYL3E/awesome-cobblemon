@@ -51,6 +51,7 @@ Tools marked with ★ are made by the team that maintains this list.
 - [Pack Doctor](https://cobble-hub.com/modpack-scanner.html) - Reads the export of a modpack, finds missing dependencies and duplicate mods.
 - [mclo.gs](https://mclo.gs/) - Share a log file with a short link when you ask for help.
 - [Command generator](https://pokerayou.academy/en/cobblemon-command-generator/) ★ - Writes `/spawnpokemon` and `/givepokemon` lines with every property of 1.8.4.
+- [Datapack generator](https://pokerayou.academy/en/cobblemon-datapack-generator/) ★ - Custom spawns, starters and drops without writing JSON, and a checker for your files.
 
 ## Guides
 
