@@ -55,7 +55,9 @@ Tools marked with ★ are made by the team that maintains this list.
 ## Guides
 
 - [Cobblemon Wiki](https://wiki.cobblemon.com/) - Written with the community, the first place to look.
+- [Installation guide](https://pokerayou.academy/en/cobblemon-install-guide/) ★ - Fabric or NeoForge, launcher by launcher, and the exact error messages with their fix.
 - [Beginner guide](https://pokerayou.academy/en/cobblemon-beginner-guide/) ★ - What to do first, in order.
+- [Fishing](https://pokerayou.academy/en/cobblemon-fishing/) ★ - What bites where, with which bait and which Lure level, for 160 Pokémon.
 - [Crafting recipes](https://pokerayou.academy/en/cobblemon-crafting-recipes/) ★ - All 789 recipes, with a search field.
 - [Evolutions](https://pokerayou.academy/en/cobblemon-evolution-guide/) ★ - What each of the 692 evolutions needs, one by one.
 - [Mega Evolution](https://pokerayou.academy/en/cobblemon-mega-evolution/) ★ - Which add-ons to install, and where each Mega Stone comes from.
@@ -224,7 +226,7 @@ After an update of Cobblemon, update its add-ons at the same time: one made for 
 - [Cobblemon Transporter](https://github.com/ArchieDxncan/Cobblemon-Transporter) - Converts Pokémon between Cobblemon and the main games.
 - [PokeBrawl](https://github.com/xjoje6/PokeBrawl) - Real-time 3D battles in Godot, with the models of Cobblemon.
 - [Cobblemon for Bedrock](https://github.com/kirbycope/cobblemon-bedrock) - A fan port to Minecraft Bedrock Edition, still in progress.
-- [French translation pack](https://github.com/NYL3E/cobblemon-francais) ★ - French texts for Cobblemon add-ons that have none.
+- [French translation pack](https://pokerayou.academy/guides/cobblemon-en-francais/#pack) ★ - A resource pack with the 572 French texts that Cobblemon 1.8.4 lacks, and those of 19 add-ons. Page in French.
 - [Modded MC localization](https://github.com/RushanM/Modded-MC-L10n-Resource-Pack) - Russian texts for many mods, Cobblemon add-ons included.
 
 ## Contributing
