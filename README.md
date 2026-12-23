@@ -49,7 +49,9 @@ Tools marked with ★ are made by the team that maintains this list.
 - [167 add-ons by use](https://pokerayou.academy/en/cobblemon-addons/) ★ - Version, loader and what each one needs, with the result on 1.8.4.
 - [Crash log reader](https://pokerayou.academy/en/cobblemon-crash-log-reader/) ★ - Drop a crash report: it names the mod at fault and the known bug, when there is one.
 - [Pack Doctor](https://cobble-hub.com/modpack-scanner.html) - Reads the export of a modpack, finds missing dependencies and duplicate mods.
+- [Settings checker](https://pokerayou.academy/en/cobblemon-config/) ★ - What the 118 settings of `main.json` do, when a change counts, and a checker that says whether the game will read your file.
 - [mclo.gs](https://mclo.gs/) - Share a log file with a short link when you ask for help.
+- [Catch rate calculator](https://pokerayou.academy/en/cobblemon-catch-rate/) ★ - The capture formula of 1.8.4, the rate of every species, and which wild Pokémon sleep.
 - [Command generator](https://pokerayou.academy/en/cobblemon-command-generator/) ★ - Writes `/spawnpokemon` and `/givepokemon` lines with every property of 1.8.4.
 - [Datapack generator](https://pokerayou.academy/en/cobblemon-datapack-generator/) ★ - Custom spawns, starters and drops without writing JSON, and a checker for your files.
 
@@ -60,6 +62,8 @@ Tools marked with ★ are made by the team that maintains this list.
 - [Beginner guide](https://pokerayou.academy/en/cobblemon-beginner-guide/) ★ - What to do first, in order.
 - [Fishing](https://pokerayou.academy/en/cobblemon-fishing/) ★ - What bites where, with which bait and which Lure level, for 160 Pokémon.
 - [Crafting recipes](https://pokerayou.academy/en/cobblemon-crafting-recipes/) ★ - All 789 recipes, with a search field.
+- [Poké Balls](https://pokerayou.academy/en/cobblemon-poke-balls/) ★ - The 46 recipes, the three that changed in 1.7, and how to get the GS Ball.
+- [Breeding](https://pokerayou.academy/en/cobblemon-breeding/) ★ - Eggs with Cobbreeding: who can breed with whom, and an IV calculator.
 - [Evolutions](https://pokerayou.academy/en/cobblemon-evolution-guide/) ★ - What each of the 692 evolutions needs, one by one.
 - [Mega Evolution](https://pokerayou.academy/en/cobblemon-mega-evolution/) ★ - Which add-ons to install, and where each Mega Stone comes from.
 - [Trading](https://pokerayou.academy/en/cobblemon-trading/) ★ - Trade with a friend, and evolve without one.
