@@ -35,6 +35,7 @@ Tools marked with ★ are made by the team that maintains this list.
 - [CobblemonSpawns](https://cobblemonspawns.com/) - Spawn database with a seed map and a biome finder. It publishes its data sources.
 - [Where to find](https://pokerayou.academy/en/cobblemon-spawn-locations/) ★ - How spawning works, and where each species appears, read from the 1,591 spawn files.
 - [Habitats](https://pokerayou.academy/en/cobblemon-habitats/) ★ - The 51 habitats in 3D pictures, with the Pokémon each one attracts.
+- [Cobblemon tracker](https://pokerayou.academy/en/cobblemon-tracker/) ★ - Check off the 905 species, or read your game file: it says what to evolve next and which biome to visit, and compares two lists by link.
 
 ### Build a team
 
@@ -213,6 +214,7 @@ After an update of Cobblemon, update its add-ons at the same time: one made for 
 - [cobblemon-data](https://github.com/NYL3E/cobblemon-data) ★ - Version 1.8.4 as clean JSON and CSV: species, evolutions, spawns, habitats, structures, moves, TMs, recipes, drops, rides. Served by jsDelivr.
 - [Cobblemon 1.8.4 on Kaggle](https://www.kaggle.com/datasets/pokenyle/cobblemon-data) ★ - The same tables, ready for a notebook.
 - [Cobblemon spreadsheet](https://pokerayou.academy/en/cobblemon-spreadsheet/) ★ - One Excel file with every spawn, recipe and drop.
+- [Cobblemon statistics](https://pokerayou.academy/en/cobblemon-statistics/) ★ - Downloads, players online, most used add-ons and versions, counted in December 2026.
 - [Cobblemon MCP server](https://github.com/NYL3E/cobblemon-mcp) ★ - Lets an AI assistant (Claude, Codex, Gemini CLI, Cursor) answer from the data of 1.8.4, on your own computer.
 
 ## Make your own add-on
