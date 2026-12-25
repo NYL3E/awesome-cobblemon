@@ -68,6 +68,8 @@ Tools marked with ★ are made by the team that maintains this list.
 - [Legendary Pokémon](https://pokerayou.academy/en/cobblemon-legendaries/) ★ - The 94 of them: which add-on brings each one, and how it appears.
 - [Legendary Monuments, step by step](https://pokerayou.academy/en/cobblemon-legendary-monuments/) ★ - The 62 Pokémon of that mod: items, recipes, temples and levels. Read from the files of version 8.2.
 - [Fishing](https://pokerayou.academy/en/cobblemon-fishing/) ★ - What bites where, with which bait and which Lure level, for 160 Pokémon.
+- [Poké Snack recipes](https://pokerayou.academy/en/cobblemon-poke-snack/) ★ - Type a Pokémon: the biome and the three seasonings that attract it, for 871 species.
+- [Berries](https://pokerayou.academy/en/cobblemon-berries/) ★ - Where the 30 wild ones grow, how to get the 40 others by mutation, and growing times checked in game.
 - [Crafting recipes](https://pokerayou.academy/en/cobblemon-crafting-recipes/) ★ - All 789 recipes, with a search field.
 - [Poké Balls](https://pokerayou.academy/en/cobblemon-poke-balls/) ★ - The 46 recipes, the three that changed in 1.7, and how to get the GS Ball.
 - [Breeding](https://pokerayou.academy/en/cobblemon-breeding/) ★ - Eggs with Cobbreeding: who can breed with whom, and an IV calculator.
