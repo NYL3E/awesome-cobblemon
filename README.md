@@ -74,6 +74,7 @@ Tools marked with ★ are made by the team that maintains this list.
 - [Poké Balls](https://pokerayou.academy/en/cobblemon-poke-balls/) ★ - The 46 recipes, the three that changed in 1.7, and how to get the GS Ball.
 - [Breeding](https://pokerayou.academy/en/cobblemon-breeding/) ★ - Eggs with Cobbreeding: who can breed with whom, and an IV calculator.
 - [Evolutions](https://pokerayou.academy/en/cobblemon-evolution-guide/) ★ - What each of the 692 evolutions needs, one by one.
+- [Friendship](https://pokerayou.academy/en/cobblemon-friendship/) ★ - What raises it, why it gets stuck, and a calculator for all 905 Pokémon. Tried in the game.
 - [Mega Evolution](https://pokerayou.academy/en/cobblemon-mega-evolution/) ★ - Which add-ons to install, and where each Mega Stone comes from.
 - [Trading](https://pokerayou.academy/en/cobblemon-trading/) ★ - Trade with a friend, and evolve without one.
 - [Regional forms](https://pokerayou.academy/en/cobblemon-regional-forms/) ★ - The 64 forms, and the seven that are still missing.
