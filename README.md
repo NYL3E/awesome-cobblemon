@@ -59,11 +59,14 @@ Tools marked with ★ are made by the team that maintains this list.
 ## Guides
 
 - [Cobblemon Wiki](https://wiki.cobblemon.com/) - Written with the community, the first place to look.
+- [Guides with one search](https://pokerayou.academy/en/) ★ - Type a Pokémon, a move, an item or a recipe: it opens the page that answers.
 - [Installation guide](https://pokerayou.academy/en/cobblemon-install-guide/) ★ - Fabric or NeoForge, launcher by launcher, and the exact error messages with their fix.
 - [Server setup and memory](https://pokerayou.academy/en/cobblemon-server-setup/) ★ - How to make a Cobblemon server, with the memory it really used, measured with 0, 1, 5 and 10 players.
 - [Beginner guide](https://pokerayou.academy/en/cobblemon-beginner-guide/) ★ - What to do first, in order.
 - [Pokédex](https://pokerayou.academy/en/cobblemon-pokedex/) ★ - The recipe, scanning, why it does not register, search, commands, and the mods that work with 1.8.4.
 - [Missing Pokémon](https://pokerayou.academy/en/cobblemon-missing-pokemon/) ★ - The 120 that Cobblemon 1.8.4 does not have, the add-ons that bring them, and where they spawn.
+- [Legendary Pokémon](https://pokerayou.academy/en/cobblemon-legendaries/) ★ - The 94 of them: which add-on brings each one, and how it appears.
+- [Legendary Monuments, step by step](https://pokerayou.academy/en/cobblemon-legendary-monuments/) ★ - The 62 Pokémon of that mod: items, recipes, temples and levels. Read from the files of version 8.2.
 - [Fishing](https://pokerayou.academy/en/cobblemon-fishing/) ★ - What bites where, with which bait and which Lure level, for 160 Pokémon.
 - [Crafting recipes](https://pokerayou.academy/en/cobblemon-crafting-recipes/) ★ - All 789 recipes, with a search field.
 - [Poké Balls](https://pokerayou.academy/en/cobblemon-poke-balls/) ★ - The 46 recipes, the three that changed in 1.7, and how to get the GS Ball.
