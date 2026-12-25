@@ -67,6 +67,7 @@ Tools marked with ★ are made by the team that maintains this list.
 - [Missing Pokémon](https://pokerayou.academy/en/cobblemon-missing-pokemon/) ★ - The 120 that Cobblemon 1.8.4 does not have, the add-ons that bring them, and where they spawn.
 - [Legendary Pokémon](https://pokerayou.academy/en/cobblemon-legendaries/) ★ - The 94 of them: which add-on brings each one, and how it appears.
 - [Legendary Monuments, step by step](https://pokerayou.academy/en/cobblemon-legendary-monuments/) ★ - The 62 Pokémon of that mod: items, recipes, temples and levels. Read from the files of version 8.2.
+- [Raid Dens](https://pokerayou.academy/en/cobblemon-raid-dens/) ★ - How to find a den, what each of the seven tiers gives, the 942 bosses, the commands, and how to switch legendary raids on. Tried in the game.
 - [Fishing](https://pokerayou.academy/en/cobblemon-fishing/) ★ - What bites where, with which bait and which Lure level, for 160 Pokémon.
 - [Poké Snack recipes](https://pokerayou.academy/en/cobblemon-poke-snack/) ★ - Type a Pokémon: the biome and the three seasonings that attract it, for 871 species.
 - [Berries](https://pokerayou.academy/en/cobblemon-berries/) ★ - Where the 30 wild ones grow, how to get the 40 others by mutation, and growing times checked in game.
