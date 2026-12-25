@@ -60,6 +60,7 @@ Tools marked with ★ are made by the team that maintains this list.
 
 - [Cobblemon Wiki](https://wiki.cobblemon.com/) - Written with the community, the first place to look.
 - [Installation guide](https://pokerayou.academy/en/cobblemon-install-guide/) ★ - Fabric or NeoForge, launcher by launcher, and the exact error messages with their fix.
+- [Server setup and memory](https://pokerayou.academy/en/cobblemon-server-setup/) ★ - How to make a Cobblemon server, with the memory it really used, measured with 0, 1, 5 and 10 players.
 - [Beginner guide](https://pokerayou.academy/en/cobblemon-beginner-guide/) ★ - What to do first, in order.
 - [Pokédex](https://pokerayou.academy/en/cobblemon-pokedex/) ★ - The recipe, scanning, why it does not register, search, commands, and the mods that work with 1.8.4.
 - [Missing Pokémon](https://pokerayou.academy/en/cobblemon-missing-pokemon/) ★ - The 120 that Cobblemon 1.8.4 does not have, the add-ons that bring them, and where they spawn.
@@ -207,6 +208,7 @@ After an update of Cobblemon, update its add-ons at the same time: one made for 
 - [COBBLEVERSE](https://modrinth.com/modpack/cobbleverse) - A full adventure with gyms, badges, legendaries and Mega Evolution. Fabric only.
 - [All the Mons](https://github.com/AllTheMods/All-the-Mons) - All the Mods 10 with Cobblemon, a very large pack.
 - [60 modpacks compared](https://pokerayou.academy/en/cobblemon-modpacks/) ★ - What each one adds, its Cobblemon version, size and memory, with filters.
+- [COBBLEVERSE guide](https://pokerayou.academy/en/cobblemon-cobbleverse/) ★ - The 32 gyms with their biome, map item and team, the level cap, and each legendary step by step. Read from the files of version 1.8.1.
 
 ## Data
 
