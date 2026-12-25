@@ -75,6 +75,7 @@ Tools marked with ★ are made by the team that maintains this list.
 - [Breeding](https://pokerayou.academy/en/cobblemon-breeding/) ★ - Eggs with Cobbreeding: who can breed with whom, and an IV calculator.
 - [Evolutions](https://pokerayou.academy/en/cobblemon-evolution-guide/) ★ - What each of the 692 evolutions needs, one by one.
 - [Friendship](https://pokerayou.academy/en/cobblemon-friendship/) ★ - What raises it, why it gets stuck, and a calculator for all 905 Pokémon. Tried in the game.
+- [Held items](https://pokerayou.academy/en/cobblemon-held-items/) ★ - What each of the 126 does, measured in the battle engine of 1.8.4, how to get it, and which ones you lose for good.
 - [Mega Evolution](https://pokerayou.academy/en/cobblemon-mega-evolution/) ★ - Which add-ons to install, and where each Mega Stone comes from.
 - [Trading](https://pokerayou.academy/en/cobblemon-trading/) ★ - Trade with a friend, and evolve without one.
 - [Regional forms](https://pokerayou.academy/en/cobblemon-regional-forms/) ★ - The 64 forms, and the seven that are still missing.
